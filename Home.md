@@ -4,7 +4,7 @@
 This repository is for the yellow web-service "discrepency-detector"
 
 ## Class Diagram
-![Communication with external services](https://user-images.githubusercontent.com/1684807/31886137-6198f4d6-b7f3-11e7-8806-2829286d49dc.png)
+![Communication with external services](https://user-images.githubusercontent.com/1684807/31893246-5c008c9c-b80b-11e7-965f-e30f800e2b36.png)
 * Parent class **Ad**
 * 2 children classes **AdImport** and **AdFromServer** that represents respectively an Ad on the App or on the AdServer
 * **AdLink** represents a link between an AdImport and an AdFromServer: it represents that it's the same ad.
